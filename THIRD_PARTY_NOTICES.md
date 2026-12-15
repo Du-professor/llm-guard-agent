@@ -7,7 +7,7 @@ Docker image. The original license texts are stored under
 | Component | Version | License |
 | --- | --- | --- |
 | Marked | 18.0.7 | MIT |
-| DOMPurify | 3.4.12 | Apache-2.0 or MPL-2.0; distributed under Apache-2.0 |
+| DOMPurify | 3.5.1 | Apache-2.0 or MPL-2.0; distributed under Apache-2.0 |
 | Highlight.js browser assets | 11.11.1 | BSD-3-Clause |
 | Apache ECharts | 6.1.0 | Apache-2.0 |
 | Inter | 5.3.0 package | OFL-1.1 |

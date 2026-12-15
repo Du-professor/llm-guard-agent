@@ -9,9 +9,9 @@
   {
     "file": "purify.min.js",
     "package": "dompurify",
-    "version": "3.4.12",
+    "version": "3.5.1",
     "license": "Apache-2.0",
-    "sha256": "c45ba939765574f96cbf35ee9b6d89f73756a17921814425e74b82f7c54603ce"
+    "sha256": "a13be6d8a4a810f42894a3112b219d642e403146100afee22d923a0ae9476d64"
   },
   {
     "file": "highlight.min.js",
