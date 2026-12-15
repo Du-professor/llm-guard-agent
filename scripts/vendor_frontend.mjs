@@ -19,7 +19,7 @@ const assets = [
     source: "dompurify/dist/purify.min.js",
     target: "purify.min.js",
     packageName: "dompurify",
-    version: "3.4.12",
+    version: "3.5.1",
     license: "Apache-2.0",
   },
   {

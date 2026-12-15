@@ -159,7 +159,7 @@ docker pull ghcr.io/du-professor/llm-guard-agent@sha256:<IMAGE_DIGEST>
 
 ### 前置条件 / Prerequisites
 
-- Go `1.26.5+`
+- Go `1.26.12+`
 - Python `3.12`
 - GitHub CLI，可选，用于下载模型 / GitHub CLI, optional, for model download
 - Node.js `20.15.1`，仅用于重新生成或测试前端资产 / Node.js `20.15.1`, only for regenerating or testing frontend assets
@@ -340,10 +340,10 @@ The ports use independent routers: 1079 exposes no dashboard, logs, or static as
 
 | 层 / Layer | 技术 / Technologies |
 | --- | --- |
-| 网关 / Gateway | Go 1.26.5, `net/http`, YAML v3 |
+| 网关 / Gateway | Go 1.26.12, `net/http`, YAML v3 |
 | 推理 / Inference | Python 3.12, NumPy 2.5.1, ONNX Runtime 1.27.0, Tokenizers 0.23.1, OpenCC 1.4.1 |
 | 模型训练 / Training | PyTorch, Transformers, BERT Base Chinese |
-| 前端 / Frontend | HTML, CSS, JavaScript, Marked 18.0.7, DOMPurify 3.4.12, Highlight.js 11.11.1, ECharts 6.1.0 |
+| 前端 / Frontend | HTML, CSS, JavaScript, Marked 18.0.7, DOMPurify 3.5.1, Highlight.js 11.11.1, ECharts 6.1.0 |
 | 发布 / Release | Docker Buildx, GHCR, Trivy, Gitleaks, SBOM, GitHub attestations |
 
 前端第三方资产版本、SHA256 和许可证见 `internal/web/static/vendor/vendor-manifest.json` 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
